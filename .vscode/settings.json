@@ -1,0 +1,8 @@
+{
+    "editor.wordWrap": "wordWrapColumn",
+    "editor.defaultFormatter": "vscode.typescript-language-features",
+    "files.autoSave": "onWindowChange",
+    "editor.formatOnSave": true,
+    "editor.allowVariableFontsInAccessibilityMode": true,
+    "editor.codeActions.triggerOnFocusChange": true
+}
