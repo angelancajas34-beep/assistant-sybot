@@ -1,12 +1,13 @@
 /**
  * For more details on how to configure Wrangler, refer to:
  * https://developers.cloudflare.com/workers/wrangler/configuration/
- */
+ *// wrangler.jsonc
+"name": "mybot",
 {
 	"$schema": "node_modules/wrangler/config-schema.json",
-	"name": "assistant-sybot",
+	"name": "mybot",
 	"main": "src/index.ts",
-	"compatibility_date": "2025-03-27",
+	"compatibility_date": "2026-20-28",
 	"observability": {
 		"enabled": true
 	},
